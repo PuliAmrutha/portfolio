@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amrutha Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#a9a63a,#b152ab);
+color:white;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:40px 20px;
+}
+
+.profile{
+width:200px;
+height:200px;
+border-radius:50%;
+border:4px solid hotpink;
+}
+
+.tagline{
+margin:15px 0;
+font-size:18px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin:20px 0;
+}
+
+.cards span{
+border:1px solid white;
+padding:8px 15px;
+border-radius:20px;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+button{
+padding:12px 30px;
+border-radius:25px;
+border:none;
+margin:5px;
+font-size:16px;
+background:linear-gradient(to right,rgb(44, 102, 161),rgb(99, 152, 159));
+color:white;
+cursor:pointer;
+}
+
+.outline{
+background:transparent;
+border:2px solid cyan;
+}
+
+/* ABOUT */
+
+#about{
+padding:40px 20px;
+text-align:center;
+}
+
+#about h2{
+color:gold;
+margin-bottom:15px;
+}
+
+#about p{
+max-width:700px;
+margin:auto;
+line-height:1.6;
+font-size:18px;
+}
+
+/* INTEREST */
+
+.interest{
+margin:40px auto;
+width:300px;
+border:2px solid white;
+border-radius:25px;
+text-align:center;
+padding:15px;
+}
+
+.interest h2{
+color:gold;
+}
+
+.interest p{
+font-size:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.profile{
+width:150px;
+height:150px;
+}
+
+.tagline{
+font-size:15px;
+}
+
+#about p{
+font-size:15px;
+}
+}
+
+/* LAPTOP */
+
+@media(min-width:1024px){
+
+.hero{
+padding:80px;
+}
+
+.profile{
+width:250px;
+height:250px;
+}
+
+.tagline{
+font-size:22px;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<img src="psi.jpeg" class="profile">
+
+<h1>PULI AMRUTHA</h1>
+
+<p class="tagline">
+Aspiring Frontend Developer focused on modern web design and real-world solutions
+</p>
+
+<div class="cards">
+<span>Roll No: 23481A12I9</span>
+<span>B.Tech IT</span>
+<span>CGPA: 8.95</span>
+</div>
+
+<div class="buttons">
+<button>View Portfolio</button>
+<button class="outline">Contact Me</button>
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I’m <b>Amrutha</b>, a 3rd-year IT student with CGPA <b>8.95</b>. I love building responsive websites and interactive UI.
+</p>
+
+<p>
+I created <b>Smart Study Planner & Stress Reliever</b> to help students manage studies and reduce stress.
+</p>
+
+</section>
+
+<section class="interest">
+
+<h2>💻 Area Of Interest</h2>
+<p>🌐 Frontend Developer</p>
+
+</section>
+
+</body>
+</html>
