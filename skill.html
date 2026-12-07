@@ -1,13 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Skills & Expertise</title>
 
 <style>
+
 *{
     box-sizing:border-box;
-    font-family: Arial, sans-serif;
+    font-family:Arial, sans-serif;
 }
 
 body{
@@ -16,16 +19,21 @@ body{
 }
 
 .container{
-    padding:20px;
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:25px;
 }
 
 h1{
     text-align:center;
+    font-size:36px;
+    margin-bottom:30px;
 }
 
 .card{
     background:white;
-    padding:20px;
+    padding:25px;
     border-radius:15px;
     margin-bottom:25px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
@@ -39,6 +47,7 @@ h1{
     display:flex;
     justify-content:space-between;
     margin-bottom:6px;
+    font-size:16px;
 }
 
 .progress{
@@ -53,17 +62,131 @@ h1{
     border-radius:20px;
 }
 
-/* colors */
+/* Colors */
 
-.tech{ background:linear-gradient(to right,#00c6ff,#0072ff);}
-.soft{ background:linear-gradient(to right,#1e3c72,#2a5298);}
+.tech{
+    background:linear-gradient(to right,#00c6ff,#0072ff);
+}
+
+.soft{
+    background:linear-gradient(to right,#1e3c72,#2a5298);
+}
 
 .section-title{
     font-size:20px;
     margin-bottom:15px;
+    font-weight:bold;
 }
-</style>
 
+/* LAPTOP */
+
+@media screen and (min-width:1025px){
+
+    .container{
+        max-width:1200px;
+        padding:30px;
+    }
+
+    h1{
+        font-size:36px;
+    }
+
+    .card{
+        padding:30px;
+    }
+
+}
+
+/* TABLET */
+
+@media screen and (min-width:768px) and (max-width:1024px){
+
+    .container{
+        padding:20px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    .card{
+        padding:22px;
+    }
+
+    .section-title{
+        font-size:19px;
+    }
+
+    .skill-title{
+        font-size:15px;
+    }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width:767px){
+
+    .container{
+        padding:12px;
+    }
+
+    h1{
+        font-size:25px;
+        margin-bottom:20px;
+    }
+
+    .card{
+        padding:16px;
+        border-radius:12px;
+        margin-bottom:18px;
+    }
+
+    .section-title{
+        font-size:18px;
+    }
+
+    .skill{
+        margin:18px 0;
+    }
+
+    .skill-title{
+        font-size:14px;
+    }
+
+    .progress{
+        height:9px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width:400px){
+
+    .container{
+        padding:10px;
+    }
+
+    h1{
+        font-size:22px;
+    }
+
+    .card{
+        padding:13px;
+    }
+
+    .section-title{
+        font-size:16px;
+    }
+
+    .skill-title{
+        font-size:13px;
+    }
+
+}
+
+</style>
 </head>
 
 <body>
@@ -73,15 +196,16 @@ h1{
 <h1>Skills & Expertise</h1>
 
 <div class="card">
+
 <div class="section-title">⚙ Technical Skills</div>
 
 <div class="skill">
-<div class="skill-title">HTML<span>90%</span></div>
+<div class="skill-title">HTML <span>90%</span></div>
 <div class="progress"><div class="bar tech" style="width:90%"></div></div>
 </div>
 
 <div class="skill">
-<div class="skill-title">CSS<span>85%</span></div>
+<div class="skill-title">CSS <span>85%</span></div>
 <div class="progress"><div class="bar tech" style="width:85%"></div></div>
 </div>
 
@@ -91,8 +215,8 @@ h1{
 </div>
 
 <div class="skill">
-<div class="skill-title">Python <span>85%</span></div>
-<div class="progress"><div class="bar tech" style="width:85%"></div></div>
+<div class="skill-title">Python <span>90%</span></div>
+<div class="progress"><div class="bar tech" style="width:90%"></div></div>
 </div>
 
 <div class="skill">
@@ -101,13 +225,14 @@ h1{
 </div>
 
 <div class="skill">
-<div class="skill-title">C Programming <span>70%</span></div>
-<div class="progress"><div class="bar tech" style="width:70%"></div></div>
+<div class="skill-title">ServiceNow <span>90%</span></div>
+<div class="progress"><div class="bar tech" style="width:90%"></div></div>
 </div>
 
 </div>
 
 <div class="card">
+
 <div class="section-title">👥 Soft Skills</div>
 
 <div class="skill">

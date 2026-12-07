@@ -1,198 +1,385 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amrutha Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrutha Portfolio</title>
 
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Poppins,sans-serif;
-}
+    <style>
+        /* COMMON CSS */
 
-body{
-background:linear-gradient(135deg,#a9a63a,#b152ab);
-color:white;
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
 
-/* HERO */
+        body {
+            background: linear-gradient(135deg, #a9a63a, #b152ab);
+            color: white;
+        }
 
-.hero{
-text-align:center;
-padding:40px 20px;
-}
+        /* HERO SECTION */
 
-.profile{
-width:200px;
-height:200px;
-border-radius:50%;
-border:4px solid hotpink;
-}
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+        }
 
-.tagline{
-margin:15px 0;
-font-size:18px;
-}
+        .profile {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid hotpink;
+            object-fit: cover;
+        }
 
-.cards{
-display:flex;
-justify-content:center;
-gap:15px;
-flex-wrap:wrap;
-margin:20px 0;
-}
+        h1 {
+            margin-top: 10px;
+        }
 
-.cards span{
-border:1px solid white;
-padding:8px 15px;
-border-radius:20px;
-}
+        .tagline {
+            margin: 15px 0;
+            font-size: 18px;
+        }
 
-.buttons{
-margin-top:20px;
-}
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
 
-button{
-padding:12px 30px;
-border-radius:25px;
-border:none;
-margin:5px;
-font-size:16px;
-background:linear-gradient(to right,rgb(44, 102, 161),rgb(99, 152, 159));
-color:white;
-cursor:pointer;
-}
+        .cards span {
+            border: 1px solid white;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
 
-.outline{
-background:transparent;
-border:2px solid cyan;
-}
+        /* BUTTONS */
 
-/* ABOUT */
+        .buttons {
+            margin-top: 20px;
+        }
 
-#about{
-padding:40px 20px;
-text-align:center;
-}
+        button {
+            padding: 12px 30px;
+            border-radius: 25px;
+            border: none;
+            margin: 5px;
+            font-size: 16px;
+            background: linear-gradient(to right,
+                rgb(44, 102, 161),
+                rgb(99, 152, 159));
+            color: white;
+            cursor: pointer;
+        }
 
-#about h2{
-color:gold;
-margin-bottom:15px;
-}
+        .outline {
+            background: transparent;
+            border: 2px solid cyan;
+        }
 
-#about p{
-max-width:700px;
-margin:auto;
-line-height:1.6;
-font-size:18px;
-}
+        /* ABOUT SECTION */
 
-/* INTEREST */
+        #about {
+            padding: 40px 20px;
+            text-align: center;
+        }
 
-.interest{
-margin:40px auto;
-width:300px;
-border:2px solid white;
-border-radius:25px;
-text-align:center;
-padding:15px;
-}
+        #about h2 {
+            color: gold;
+            margin-bottom: 15px;
+        }
 
-.interest h2{
-color:gold;
-}
+        #about p {
+            max-width: 700px;
+            margin: 10px auto;
+            line-height: 1.6;
+            font-size: 18px;
+        }
 
-.interest p{
-font-size:20px;
-}
+        /* INTEREST SECTION */
 
-/* MOBILE */
+        .interest {
+            margin: 40px auto;
+            width: 300px;
+            max-width: 90%;
+            border: 2px solid white;
+            border-radius: 25px;
+            text-align: center;
+            padding: 15px;
+        }
 
-@media(max-width:768px){
+        .interest h2 {
+            color: gold;
+        }
 
-.profile{
-width:150px;
-height:150px;
-}
+        .interest p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
 
-.tagline{
-font-size:15px;
-}
+        /* TABLET */
 
-#about p{
-font-size:15px;
-}
-}
+        @media screen and (min-width: 481px) and (max-width: 768px) {
 
-/* LAPTOP */
+            .hero {
+                padding: 40px 20px;
+            }
 
-@media(min-width:1024px){
+            .profile {
+                width: 160px;
+                height: 160px;
+            }
 
-.hero{
-padding:80px;
-}
+            h1 {
+                font-size: 26px;
+            }
 
-.profile{
-width:250px;
-height:250px;
-}
+            .tagline {
+                font-size: 16px;
+            }
 
-.tagline{
-font-size:22px;
-}
-}
-</style>
+            .cards {
+                gap: 10px;
+            }
 
+            #about p {
+                font-size: 16px;
+            }
+
+            .interest {
+                width: 280px;
+            }
+        }
+
+        /* MOBILE */
+
+        @media screen and (min-width: 361px) and (max-width: 480px) {
+
+            .hero {
+                padding: 30px 15px;
+            }
+
+            .profile {
+                width: 130px;
+                height: 130px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+            .tagline {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .cards span {
+                font-size: 13px;
+            }
+
+            .buttons {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            button {
+                width: 180px;
+                font-size: 14px;
+            }
+
+            #about {
+                padding: 25px 15px;
+            }
+
+            #about h2 {
+                font-size: 22px;
+            }
+
+            #about p {
+                font-size: 14px;
+            }
+
+            .interest {
+                width: 85%;
+                margin: 25px auto;
+            }
+
+            .interest h2 {
+                font-size: 20px;
+            }
+
+            .interest p {
+                font-size: 16px;
+            }
+        }
+
+        /* SMALL MOBILE */
+
+        @media screen and (max-width: 360px) {
+
+            .hero {
+                padding: 25px 10px;
+            }
+
+            .profile {
+                width: 110px;
+                height: 110px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            .tagline {
+                font-size: 13px;
+                line-height: 1.5;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+                gap: 8px;
+            }
+
+            .cards span {
+                font-size: 12px;
+            }
+
+            .buttons {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            button {
+                width: 160px;
+                font-size: 13px;
+            }
+
+            #about {
+                padding: 20px 12px;
+            }
+
+            #about h2 {
+                font-size: 20px;
+            }
+
+            #about p {
+                font-size: 13px;
+            }
+
+            .interest {
+                width: 90%;
+                margin: 20px auto;
+                padding: 12px;
+            }
+
+            .interest h2 {
+                font-size: 18px;
+            }
+
+            .interest p {
+                font-size: 15px;
+            }
+        }
+
+        /* LAPTOP AND DESKTOP */
+
+        @media screen and (min-width: 1024px) {
+
+            .hero {
+                padding: 80px;
+            }
+
+            .profile {
+                width: 250px;
+                height: 250px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .tagline {
+                font-size: 22px;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
 
-<section class="hero">
+    <!-- HERO SECTION -->
 
-<img src="psi.jpeg" class="profile">
+    <section class="hero">
 
-<h1>PULI AMRUTHA</h1>
+        <img src="psi.jpeg"
+             class="profile"
+             alt="Amrutha Profile Photo">
 
-<p class="tagline">
-Aspiring Frontend Developer focused on modern web design and real-world solutions
-</p>
+        <h1>PULI AMRUTHA</h1>
 
-<div class="cards">
-<span>Roll No: 23481A12I9</span>
-<span>B.Tech IT</span>
-<span>CGPA: 8.95</span>
-</div>
+        <p class="tagline">
+            Aspiring Frontend Developer focused on modern web design
+            and real-world solutions
+        </p>
 
-<div class="buttons">
-<button>View Portfolio</button>
-<button class="outline">Contact Me</button>
-</div>
+        <div class="cards">
+            <span>Roll No: 23481A12I9</span>
+            <span>B.Tech IT</span>
+            <span>CGPA: 8.86</span>
+        </div>
 
-</section>
+        <div class="buttons">
+            <button>View Portfolio</button>
+            <button class="outline">Contact Me</button>
+        </div>
 
-<section id="about">
+    </section>
 
-<h2>About Me</h2>
+    <!-- ABOUT SECTION -->
 
-<p>
-I’m <b>Amrutha</b>, a 3rd-year IT student with CGPA <b>8.95</b>. I love building responsive websites and interactive UI.
-</p>
+    <section id="about">
 
-<p>
-I created <b>Smart Study Planner & Stress Reliever</b> to help students manage studies and reduce stress.
-</p>
+        <h2>About Me</h2>
 
-</section>
+        <p>
+            I'm <b>Amrutha</b>, a final-year Information Technology
+            student with CGPA <b>8.86</b>. I love building responsive
+            websites and interactive user interfaces.
+        </p>
 
-<section class="interest">
+        <p>
+            I created <b>Smart Study Planner & Stress Reliever</b>
+            to help students manage studies and reduce stress.
+        </p>
 
-<h2>💻 Area Of Interest</h2>
-<p>🌐 Frontend Developer</p>
+    </section>
 
-</section>
+    <!-- INTEREST SECTION -->
+
+    <section class="interest">
+
+        <h2>💻 Area Of Interest</h2>
+
+        <p>🌐 Frontend Developer</p>
+
+    </section>
 
 </body>
 </html>

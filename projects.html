@@ -1,220 +1,479 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<title>Projects & Experience</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <title>Projects & Experience</title>
 
-<style>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-body{
-margin:0;
-font-family:Arial;
-background:#6176a0;
-}
+    <style>
 
-/* WRAPPER */
+        * {
+            box-sizing: border-box;
+        }
 
-.wrapper{
-max-width:1100px;
-margin:auto;
-padding:40px 20px;
-}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #6176a0;
+        }
 
-/* HEADER */
+        /* WRAPPER */
 
-h1{
-text-align:center;
-font-size:36px;
-}
+        .wrapper {
+            max-width: 1250px;
+            margin: auto;
+            padding: 40px 20px;
+        }
 
-.line{
-width:70px;
-height:4px;
-background:#12b8d4;
-margin:10px auto 40px;
-border-radius:10px;
-}
+        /* HEADER */
 
-/* EXPERIENCE */
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: white;
+        }
 
-.exp-card{
-background:white;
-border-radius:25px;
-padding:30px;
-margin-bottom:30px;
-box-shadow:0 10px 25px rgba(0,0,0,.1);
-}
+        .line {
+            width: 70px;
+            height: 4px;
+            background: #12b8d4;
+            margin: 10px auto 40px;
+            border-radius: 10px;
+        }
 
-.icon{
-background:#12b8d4;
-width:50px;
-height:50px;
-border-radius:12px;
-display:flex;
-align-items:center;
-justify-content:center;
-color:white;
-margin-bottom:15px;
-}
+        /* EXPERIENCE */
 
-ul{
-padding-left:20px;
-color:#555;
-line-height:1.7;
-}
+        .experience {
+            width: 100%;
+            margin-bottom: 35px;
+        }
 
-/* FEATURED PROJECT */
+        .exp-card {
+            background: white;
+            border-radius: 25px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,.1);
+        }
 
-.project-card{
-max-width:450px;
-margin:40px auto;
-background:white;
-border-radius:25px;
-padding:30px;
-box-shadow:0 10px 25px rgba(0,0,0,.1);
-}
+        .icon {
+            background: #12b8d4;
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
 
-.badge{
-background:#12b8d4;
-color:white;
-padding:8px 18px;
-border-radius:30px;
-display:inline-block;
-font-size:14px;
-margin-bottom:15px;
-}
+        ul {
+            padding-left: 20px;
+            color: #555;
+            line-height: 1.7;
+        }
 
-.desc{
-color:#666;
-line-height:1.7;
-}
+        /* PROJECT SECTION */
 
-.tags span{
-display:inline-block;
-padding:6px 14px;
-border-radius:20px;
-margin:10px 6px 0 0;
-font-size:13px;
-background:#eef4ff;
-}
+        .project-section {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            align-items: stretch;
+        }
 
-.btn{
-margin-top:20px;
-padding:14px;
-border-radius:30px;
-text-align:center;
-font-weight:bold;
-display:block;
-text-decoration:none;
-}
+        /* PROJECT CARD */
 
-.primary{
-background:linear-gradient(to right,#12b8d4,#1b4fd6);
-color:white;
-}
+        .project-card {
+            flex: 1 1 280px;
+            max-width: 370px;
+            min-width: 0;
+            margin: 0;
+            background: white;
+            border-radius: 25px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,.1);
+            transition: transform 0.3s;
+        }
 
-.outline{
-border:2px solid #12b8d4;
-color:#12b8d4;
-margin-top:12px;
-}
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
 
-.project-img{
-width:100%;
-border-radius:15px;
-margin-top:25px;
-}
+        .project-card h2 {
+            color: #17365d;
+            font-size: 21px;
+            line-height: 1.4;
+        }
 
-/* DESKTOP LAYOUT */
+        .project-card h3 {
+            color: #17365d;
+            margin-top: 25px;
+        }
 
-@media(min-width:900px){
+        /* BADGE */
 
-.flex{
-display:flex;
-gap:40px;
-align-items:flex-start;
-}
+        .badge {
+            background: #12b8d4;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 30px;
+            display: inline-block;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
 
-.project-card{
-margin:0;
-}
+        /* DESCRIPTION */
 
-}
+        .desc {
+            color: #666;
+            line-height: 1.7;
+            font-size: 14px;
+        }
 
-</style>
+        /* TECHNOLOGY TAGS */
+
+        .tags {
+            margin-top: 12px;
+        }
+
+        .tags span {
+            display: inline-block;
+            padding: 7px 12px;
+            border-radius: 20px;
+            margin: 5px 4px 5px 0;
+            font-size: 12px;
+            background: #eef4ff;
+            color: #174b7c;
+        }
+
+        /* BUTTONS */
+
+        .btn {
+            margin-top: 20px;
+            padding: 13px;
+            border-radius: 30px;
+            text-align: center;
+            font-weight: bold;
+            display: block;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        .primary {
+            background: linear-gradient(to right,#12b8d4,#1b4fd6);
+            color: white;
+        }
+
+        .primary:hover {
+            opacity: 0.85;
+        }
+
+        .outline {
+            border: 2px solid #12b8d4;
+            color: #12b8d4;
+            margin-top: 12px;
+        }
+
+        .outline:hover {
+            background: #12b8d4;
+            color: white;
+        }
+
+        /* PROJECT IMAGE */
+
+        .project-img {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 25px;
+            display: block;
+        }
+
+        /* LAPTOP */
+
+        @media (min-width: 901px) {
+
+            .wrapper {
+                max-width: 1250px;
+            }
+
+            .project-section {
+                flex-direction: row;
+                flex-wrap: nowrap;
+                gap: 20px;
+            }
+
+            .project-card {
+                flex: 1;
+                max-width: none;
+            }
+        }
+
+        /* TABLET */
+
+        @media (min-width: 601px) and (max-width: 900px) {
+
+            .wrapper {
+                padding: 35px 20px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .project-section {
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .project-card {
+                flex: 1 1 45%;
+                max-width: 100%;
+            }
+
+            .exp-card {
+                padding: 25px;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            .wrapper {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            .line {
+                margin-bottom: 25px;
+            }
+
+            .exp-card,
+            .project-card {
+                padding: 20px;
+                border-radius: 18px;
+            }
+
+            .project-section {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .project-card {
+                width: 100%;
+                max-width: 450px;
+            }
+
+            .project-card h2 {
+                font-size: 19px;
+            }
+
+            ul {
+                font-size: 14px;
+            }
+
+            .badge {
+                font-size: 12px;
+            }
+
+            .btn {
+                font-size: 13px;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
 
-<div class="wrapper">
+    <div class="wrapper">
 
-<h1>Projects & Experience</h1>
-<div class="line"></div>
+        <h1>Projects & Experience</h1>
 
-<div class="flex">
+        <div class="line"></div>
 
-<!-- EXPERIENCE -->
 
-<div style="flex:1">
+        <!-- EXPERIENCE -->
 
-<div class="exp-card">
+        <div class="experience">
 
-<div class="icon"><i class="fa fa-code"></i></div>
+            <div class="exp-card">
 
-<h2>Full Stack Development (MERN)</h2>
+                <div class="icon">
+                    <i class="fa fa-code"></i>
+                </div>
 
-<ul>
-<li>Built full-stack applications using MongoDB, Express.js, Node.js</li>
-<li>Designed frontend using HTML, CSS, JavaScript</li>
-<li>Created REST APIs and authentication</li>
-<li>Integrated databases and deployed applications</li>
-</ul>
+                <h2>Full Stack Development (MERN)</h2>
 
-</div>
+                <ul>
+                    <li>Built full-stack applications using MongoDB, Express.js and Node.js.</li>
 
-</div>
+                    <li>Designed frontend using HTML, CSS and JavaScript.</li>
 
-<!-- PROJECT -->
+                    <li>Created REST APIs and authentication.</li>
 
-<div style="flex:1">
+                    <li>Integrated databases and deployed applications.</li>
+                </ul>
 
-<div class="project-card">
+            </div>
 
-<div class="badge">Featured Project</div>
+        </div>
 
-<h2>SMART STUDY PLANNER & STRESS RELIEVER</h2>
 
-<div class="desc">
-Web application that analyzes student marks and study time to generate smart schedules,
-track progress and provide stress-relief tips.
-</div>
+        <!-- ALL PROJECTS -->
 
-<div class="tags">
-<span>HTML</span>
-<span>CSS</span>
-<span>JavaScript</span>
-<span>Node.js</span>
-</div>
+        <div class="project-section">
 
-<a href="https://github.com/PuliAmrutha" target="_blank" class="btn primary">
-View Case Study
-</a>
 
-<a href="https://github.com/PuliAmrutha/SmartStudyPlannerAndStressReliever" target="_blank" class="btn outline">
-View Code
-</a>
+            <!-- PROJECT 1 -->
 
-<img src="image.png" class="project-img">
+            <div class="project-card">
 
-</div>
+                <div class="badge">
+                    Featured Project
+                </div>
 
-</div>
+                <h2>SMART STUDY PLANNER & STRESS RELIEVER</h2>
 
-</div>
+                <div class="desc">
+                    Web application that analyzes student marks
+                    and study time to generate smart schedules,
+                    track progress and provide stress-relief tips.
+                </div>
 
-</div>
+                <div class="tags">
+
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Node.js</span>
+
+                </div>
+
+                <a href="https://github.com/PuliAmrutha/SmartStudyPlannerAndStressReliever"
+                    target="_blank" class="btn primary">
+                    View Code
+                </a>
+
+                <img src="image.png"
+                    class="project-img"
+                    alt="Smart Study Planner project">
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card">
+
+                <div class="badge">
+                    ServiceNow Project
+                </div>
+
+                <h2>MEDICAL DIAGNOSIS CENTER</h2>
+
+                <div class="desc">
+                    Developed a ServiceNow-based Medical Diagnosis
+                    Center application to manage patient registrations,
+                    medical test bookings, appointment slots and
+                    laboratory reports. Streamlined healthcare
+                    operations through automated workflows.
+                </div>
+
+                <div class="tags">
+
+                    <span>ServiceNow</span>
+                    <span>JavaScript</span>
+                    <span>GlideRecord</span>
+                    <span>Client Scripts</span>
+                    <span>Business Rules</span>
+
+                </div>
+
+                <h3>Key Features</h3>
+
+                <ul>
+                    <li>Patient Registration</li>
+                    <li>Medical Test Booking</li>
+                    <li>Appointment Slot Validation</li>
+                    <li>Laboratory Reports Management</li>
+                    <li>Notifications and Approvals</li>
+                    <li>Reports and Dashboards</li>
+                </ul>
+
+                <a href="https://github.com/PuliAmrutha/Medical-Diagnosis-Center"
+                    target="_blank" class="btn primary">
+                    View Code
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card">
+
+                <div class="badge">
+                    AWS Cloud Project
+                </div>
+
+                <h2>TRAVELGO – AWS-BASED TRAVEL MANAGEMENT SYSTEM</h2>
+
+                <div class="desc">
+                    Developed a responsive frontend for a travel
+                    management platform using HTML, CSS and JavaScript.
+                    Utilized AWS services for database management and
+                    cloud storage. Integrated cloud-based data storage
+                    to manage and retrieve travel-related information.
+                </div>
+
+                <div class="tags">
+
+                    <span>AWS</span>
+                    <span>Database Services</span>
+                    <span>Cloud Storage</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+
+                </div>
+
+                <h3>Key Highlights</h3>
+
+                <ul>
+                    <li>Developed a responsive travel management frontend.</li>
+                    <li>Utilized AWS services for database management.</li>
+                    <li>Used cloud storage for travel-related information.</li>
+                    <li>Integrated cloud-based data storage and retrieval.</li>
+                </ul>
+
+                <a href="https://github.com/PuliAmrutha"
+                    target="_blank" class="btn primary">
+                    View Code
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
 
 </body>
 </html>

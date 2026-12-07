@@ -1,42 +1,53 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Contact Me</title>
+
     <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #606c93, #a8e063);
+            color: white;
+            padding: 30px;
+        }
+
+        /* MAIN HEADING */
+
         .lets {
             text-align: center;
-            margin-bottom: 1%;
+            margin-bottom: 10px;
             font-size: 40px;
+            color: white;
         }
 
         .letsroll {
             width: 49px;
+            height: 5px;
             border-radius: 10px;
-            border: 2px solid rgba(35, 134, 188, 0.795);
+            background: aqua;
+            margin: 10px auto 25px;
         }
 
-        .ro {
-            display: flex;
-            justify-content: center;
-        }
+        /* DESCRIPTION */
 
         .disc {
             text-align: center;
-            font-size: 25px;
+            font-size: 22px;
             font-family: 'Times New Roman', Times, serif;
-        }
-
-        @media screen and (max-width: 768px) {
-            .disc {
-                font-size: 20px;
-            }
-
-            .lets {
-                font-size: 30px;
-            }
+            line-height: 1.6;
+            margin-bottom: 35px;
         }
 
         #sp {
@@ -44,16 +55,84 @@
             text-align: center;
         }
 
+        /* MAIN CONTENT */
+
+        .contact-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            gap: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* CONTACT DETAILS */
+
+        .contact-info {
+            flex: 1;
+            max-width: 450px;
+        }
+
+        .contact-info h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .gplg {
+            font-size: 20px;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        .e,
+        .p,
+        .l,
+        .g {
+            text-decoration: none;
+            font-size: 20px;
+            display: inline-block;
+            margin-bottom: 25px;
+            overflow-wrap: anywhere;
+            transition: 0.3s;
+        }
+
+        .e {
+            color: aqua;
+        }
+
+        .p {
+            color: blue;
+        }
+
+        .l {
+            color: rgb(79, 103, 181);
+        }
+
+        .g {
+            color: black;
+        }
+
+        .e:hover,
+        .p:hover,
+        .l:hover,
+        .g:hover {
+            text-decoration: underline;
+        }
+
+        /* RESUME BUTTON */
+
         .pdf {
-            width: 400px;
+            width: 100%;
+            max-width: 400px;
+            min-height: 55px;
             border-radius: 10px;
-            height: 50px;
             border: 2px solid aqua;
             display: flex;
             justify-content: center;
             align-items: center;
-            margin: 20px auto;
-            padding: 0;
+            margin: 15px 0;
+            padding: 10px;
+            transition: 0.3s;
         }
 
         .pdf:hover {
@@ -61,86 +140,56 @@
         }
 
         .download {
-            font-size: 30px;
+            font-size: 23px;
             color: aqua;
             text-decoration: none;
+            text-align: center;
         }
 
-        .download:hover {
+        .pdf:hover .download {
             color: white;
         }
 
-        .e {
-            text-decoration: none;
-            font-size: 25px;
-            margin-bottom: 30px;
-            color: aqua;
-        }
-
-        .p {
-            text-decoration: none;
-            font-size: 25px;
-            margin-bottom: 80px;
-            color: blue;
-        }
-
-        .l {
-            text-decoration: none;
-            font-size: 25px;
-            color: rgb(79, 103, 181);
-        }
-
-        .g {
-            text-decoration: none;
-            font-size: 25px;
-            color: black;
-        }
-
-        .gplg {
-            font-size: 20px;
-            margin-bottom: 4px;
-        }
-
-        .e,
-        .p,
-        .l,
-        .g {
-            display: inline-block;
-            margin-bottom: 26px;
-        }
+        /* CONTACT FORM */
 
         form {
+            flex: 1;
             max-width: 500px;
-            margin: 40px auto;
+            width: 100%;
             background: #ffffff;
             padding: 35px 30px;
             border-radius: 18px;
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
-            font-family: Arial, Helvetica, sans-serif;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
         }
 
         .form1 label {
             font-weight: 600;
             color: #1a1a1a;
+            display: block;
         }
 
         .form1 input,
         .form1 textarea {
             width: 100%;
-            margin: 10px 0 22px 0;
+            margin: 10px 0 22px;
             padding: 14px 16px;
             border-radius: 10px;
             border: 1.5px solid #dcdcdc;
             outline: none;
             font-size: 15px;
             color: #333;
+            font-family: Arial, sans-serif;
             transition: 0.25s ease;
         }
 
         .form1 input:focus,
         .form1 textarea:focus {
             border-color: #0bb4ff;
-            box-shadow: 0 0 0 2px rgba(35, 120, 159, 0.582);
+            box-shadow: 0 0 0 2px rgba(35, 120, 159, 0.3);
+        }
+
+        .form1 textarea {
+            resize: vertical;
         }
 
         button {
@@ -153,96 +202,354 @@
             color: #fff;
             background: linear-gradient(90deg, #09c7ff, #1542d3);
             transition: 0.25s;
+            cursor: pointer;
         }
 
         button:hover {
-            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+            transform: translateY(-3px);
         }
 
-        @media screen and (max-width:768px) {
+
+        /* MOBILE: 0 - 350px */
+
+        @media screen and (max-width: 350px) {
+
+            body {
+                padding: 15px;
+            }
+
             .lets {
-                font-size: 28px;
+                font-size: 25px;
             }
 
             .disc {
-                font-size: 18px;
-                padding: 0 10px;
+                font-size: 16px;
+                padding: 0 5px;
+                line-height: 1.5;
             }
 
-            .pdf {
+            .contact-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .contact-info {
                 width: 100%;
             }
 
-            .download {
+            .contact-info h2 {
                 font-size: 22px;
+                text-align: center;
+            }
+
+            .gplg {
+                font-size: 15px;
             }
 
             .e,
             .p,
             .l,
             .g {
-                font-size: 18px;
+                font-size: 14px;
+                margin-bottom: 18px;
+            }
+
+            .pdf {
+                width: 100%;
+                min-height: 45px;
+            }
+
+            .download {
+                font-size: 16px;
             }
 
             form {
                 width: 100%;
-                margin-top: 20px;
+                padding: 20px 15px;
+                margin: 10px 0;
+            }
+
+            .form1 input,
+            .form1 textarea {
+                padding: 11px;
+                font-size: 13px;
+            }
+
+            button {
+                padding: 12px;
+                font-size: 14px;
             }
         }
+
+
+        /* TABLET: 351 - 600px */
+
+        @media screen and (min-width: 351px) and (max-width: 600px) {
+
+            body {
+                padding: 25px;
+            }
+
+            .lets {
+                font-size: 30px;
+            }
+
+            .disc {
+                font-size: 19px;
+                padding: 0 10px;
+            }
+
+            .contact-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .contact-info {
+                width: 100%;
+                max-width: 450px;
+            }
+
+            .contact-info h2 {
+                font-size: 25px;
+            }
+
+            .gplg {
+                font-size: 17px;
+            }
+
+            .e,
+            .p,
+            .l,
+            .g {
+                font-size: 16px;
+            }
+
+            .pdf {
+                max-width: 100%;
+            }
+
+            .download {
+                font-size: 20px;
+            }
+
+            form {
+                width: 100%;
+                max-width: 450px;
+                padding: 25px 20px;
+                margin: 10px 0;
+            }
+        }
+
+
+        /* LAPTOP: 601 - 900px */
+
+        @media screen and (min-width: 601px) and (max-width: 900px) {
+
+            body {
+                padding: 30px 25px;
+            }
+
+            .lets {
+                font-size: 35px;
+            }
+
+            .disc {
+                font-size: 20px;
+            }
+
+            .contact-container {
+                gap: 25px;
+            }
+
+            .contact-info {
+                max-width: 350px;
+            }
+
+            .contact-info h2 {
+                font-size: 24px;
+            }
+
+            .gplg {
+                font-size: 17px;
+            }
+
+            .e,
+            .p,
+            .l,
+            .g {
+                font-size: 15px;
+            }
+
+            .pdf {
+                max-width: 100%;
+            }
+
+            .download {
+                font-size: 19px;
+            }
+
+            form {
+                padding: 25px 20px;
+                max-width: 420px;
+            }
+        }
+
+
+        /* DESKTOP: ABOVE 900px */
+
+        @media screen and (min-width: 901px) {
+
+            body {
+                padding: 30px;
+            }
+
+            .lets {
+                font-size: 40px;
+            }
+
+            .contact-container {
+                flex-direction: row;
+                justify-content: space-around;
+            }
+
+            .contact-info {
+                max-width: 450px;
+            }
+
+            form {
+                max-width: 500px;
+            }
+        }
+
     </style>
 </head>
 
 <body>
+
+    <!-- HEADING -->
+
     <section>
+
         <h1 class="lets">Let's Connect</h1>
-        <div class="ro">
-            <div class="letsroll"></div>
-        </div>
+
+        <div class="letsroll"></div>
 
         <p class="disc">
-            I'm always open to discussing new opportunities, research collaborations, or
-            <span id="sp">just having a chat about AI and technology</span>
+            I'm always open to discussing new opportunities,
+            research collaborations, or
+            <span id="sp">
+                just having a chat about AI and technology
+            </span>
         </p>
 
-        <h2>Get In Touch</h2>
-
-        <strong class="gplg">Email</strong><br>
-        <a class="e" href="mailto:puliamruthareddy@gmail.com">💌 puliamruthareddy@gmail.com</a><br>
-
-        <strong class="gplg">Phone</strong><br>
-        <a class="p" href="tel:+919063938163">📞 +91 9063938163</a><br>
-
-        <strong class="gplg">LinkedIn</strong><br>
-        <a class="l" href="https://www.linkedin.com/in/puli-amrutha-reddy-99432b322" target="_blank">
-            🌐 puli-amrutha-reddy-99432b322
-        </a><br>
-
-        <strong class="gplg">GitHub</strong><br>
-        <a class="g" href="https://github.com/PuliAmrutha" target="_blank">
-            🐈‍⬛ PuliAmrutha
-        </a><br>
-
-        <!-- ✅ FIXED PATH -->
-        <div class="pdf">
-            <a class="download" href="assets/Amrutha.pdf" download>
-                📩 Download Resume
-            </a>
-        </div>
     </section>
 
-    <form>
-        <div class="form1">
-            <label>Name</label><br>
-            <input type="text" placeholder="Your Full Name"><br>
 
-            <label>Email</label><br>
-            <input type="email" placeholder="Your.email@example.com"><br>
+    <!-- CONTACT DETAILS AND FORM -->
 
-            <label>Message</label><br>
-            <textarea rows="9"></textarea><br>
+    <div class="contact-container">
 
-            <button type="submit">Send Message</button>
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <strong class="gplg">Email</strong><br>
+
+            <a class="e" href="mailto:puliamruthareddy@gmail.com">
+                💌 puliamruthareddy@gmail.com
+            </a><br>
+
+
+            <strong class="gplg">Phone</strong><br>
+
+            <a class="p" href="tel:+919063938163">
+                📞 +91 9063938163
+            </a><br>
+
+
+            <strong class="gplg">LinkedIn</strong><br>
+
+            <a class="l"
+                href="https://www.linkedin.com/in/puli-amrutha-reddy-99432b322"
+                target="_blank">
+                🌐 puli-amrutha-reddy-99432b322
+            </a><br>
+
+
+            <strong class="gplg">GitHub</strong><br>
+
+            <a class="g"
+                href="https://github.com/PuliAmrutha"
+                target="_blank">
+                🐈‍⬛ PuliAmrutha
+            </a><br>
+
+
+            <!-- RESUME DOWNLOAD -->
+
+            <div class="pdf">
+
+                <a class="download"
+                    href="assets/Amrutha.pdf"
+                    download>
+                    📩 Download Resume
+                </a>
+
+            </div>
+
         </div>
-    </form>
+
+
+        <!-- CONTACT FORM -->
+
+        <form action="#" method="post">
+
+            <div class="form1">
+
+                <label for="name">Name</label>
+
+                <input type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Full Name"
+                    required>
+
+
+                <label for="email">Email</label>
+
+                <input type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your.email@example.com"
+                    required>
+
+
+                <label for="message">Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
 </body>
+
 </html>
